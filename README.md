@@ -6,4 +6,5 @@ oouh there is stars on the sky..    hi im arthur
 
 thesee are my projects im doing rn:..
 - [deezer-enhanced](https://github.com/arcthurr/deezer-enhanced): A fork of better-deezer (by @Gabizoc) and deezer-enhanced (by @duzda) in one linux app.
-- polaris-rust: @staraepp's fork of T3 Code, [Polaris](https://github.com/staraepp/polaris), rewritten in Rust in Iced ui style. The project is private right now.
+- [Polaris](https://github.com/staraepp/polaris): A T3Code fork now rewritten in Rust, which I've been working on, you can also see my own repo, which is now outdated.
+- [VKIntox](https://github.com/VKIntox/VKIntox): A reshade like vklayer for linux games. I've mainly been working on the frame generation feature here.
